@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.jpg" alt="Safirux - Safix Studios" width="100%">
+  <img src="assets/banner.gif" alt="Safirux - Safix Studios" width="100%">
 </p>
 
 <h1 align="center">Hi, I'm Safirux</h1>
